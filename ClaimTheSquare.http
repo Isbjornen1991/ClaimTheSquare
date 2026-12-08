@@ -1,0 +1,17 @@
+﻿
+@ClaimTheSquare_HostAddress = https://localhost:7180
+
+### 1. Get all claimed squares
+GET {{ClaimTheSquare_HostAddress}}/text-objects
+Accept: application/json
+
+### 2. Claim a square
+POST {{ClaimTheSquare_HostAddress}}/text-objects
+Content-Type: application/json
+
+{
+    "index": 17,
+    "text": "Terje",
+    "foreColor": "white",
+    "backColor": "green"
+}
